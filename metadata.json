@@ -1,0 +1,6 @@
+{
+  "name": "PingX VPN",
+  "description": "PingX Gaming VPN is a native Android WireGuard gaming network optimizer featuring encrypted on-device configs, real TCP/ICMP ping, jitter, and packet-loss telemetry, on-demand speed tests, and a dedicated Call of Duty Mobile gaming mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
